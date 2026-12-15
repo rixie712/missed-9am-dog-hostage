@@ -1,6 +1,6 @@
 import os
 
-# Missed 9 a.m. call excuse, first draft: ransomed keys, toast as currency.
+# Missed 9 a.m. call excuse, revised: ransomed keys, toast as currency.
 ENTRY = "Sorry I missed the 9 a.m. call: my neighbor's dog locked me out in pajamas and ransomed my keys for toast."
 
 
